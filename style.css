@@ -1,0 +1,114 @@
+body{
+    background-image: url('/images/computerpile.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 60%;
+    background-position: center;
+    margin-top: 20px auto;
+    padding: 40px 20px;
+    background-attachment: scroll;
+}
+
+.icon-bar {
+  width: 100%;
+  background-color: #555;
+  overflow: auto;
+  margin: auto;
+}
+
+.icon-bar a {
+  float: left;
+  width: 20%;
+  text-align: center;
+  padding: 12px 0;
+  transition: all 0.3s ease;
+  color: white;
+  font-size: 36px;
+}
+.icon-bar p {
+  text-align: right;
+  color: white;
+  margin: 5px;
+  padding: 5px;
+  font-weight: bold;
+}
+
+.icon-bar a:hover {
+  background-color: #000;
+}
+
+.active {
+  background-color: #04AA6D;
+}
+.container{
+    display: grid;
+     background-color: rgb(125, 238, 140);
+    max-width: fit-content;
+    margin: auto;
+    border-radius: 15px;
+    border-style: solid;
+    border-color: #000;
+    border-width: medium;
+    padding: 7px;
+    }
+.header {
+    text-align: center;
+}
+.intro{
+    text-align: center;
+}
+.container{
+  background-color:#8c8ef1;
+  display: grid;
+  
+}
+.h1 div.whatwedo {
+  text-align: center;
+  align-items: center;
+  margin: auto;
+}
+.container  .iteminfo{
+  grid-area: content;
+  text-align: center;
+}
+.container .iteminfo p{
+  font-weight: bold;
+}
+
+/*image gallery*/
+
+
+ div.gallery-item {
+  margin: 5px;
+  border: 1px solid #ccc;
+  width: 150px;
+}
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 150px;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+.gallery-item h5 {
+  text-align: center;
+  align-items: center;
+}
+.inventory-container h1{
+ display: grid;
+     background-color: rgb(125, 238, 140);
+    max-width: fit-content;
+    margin: auto;
+    border-radius: 15px;
+    border-style: solid;
+    border-color: #000;
+    border-width: medium;
+    padding: 7px;
+}
